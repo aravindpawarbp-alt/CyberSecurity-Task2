@@ -1,0 +1,45 @@
+CYBER SECURITY INTERNSHIP
+Task 2: Phishing Email Analysis Report
+
+Email Details
+
+Sender:
+support@paypaI-security.com
+
+Subject:
+Urgent! Your PayPal Account Will Be Suspended
+
+Phishing Indicators Identified
+
+1. Fake Sender Email (Email Spoofing)
+The sender's email address is suspicious because it imitates the PayPal domain. The letter "I" is used instead of the lowercase "l", making it look similar to the legitimate domain.
+
+2. Urgent Language
+The email pressures the recipient by stating that the account will be suspended within 24 hours. Creating urgency is a common phishing technique.
+
+3. Suspicious Link
+The link:
+http://paypaI-security-login.com/verify
+
+does not belong to the official PayPal website. Users should always verify URLs before clicking.
+
+4. Request for Sensitive Information
+The email asks the user to verify their account, which may be an attempt to steal login credentials or personal information.
+
+5. Brand Impersonation
+The attacker pretends to be PayPal to gain the recipient's trust.
+
+6. Social Engineering
+The email uses fear and urgency to manipulate the recipient into taking immediate action without verifying the message.
+
+Potential Security Risks
+
+- Theft of login credentials
+- Identity theft
+- Financial fraud
+- Malware infection through malicious links
+- Unauthorized access to user accounts
+
+Conclusion
+
+This email contains several phishing indicators, including email spoofing, a suspicious URL, urgent language, and social engineering tactics. Users should avoid clicking unknown links and always verify the sender before responding or sharing personal information.
